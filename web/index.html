@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>For you</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<canvas id="sky"></canvas>
+<video id="film" src="video.mp4" playsinline preload="auto"></video>
+<button id="enter">Tap to enter the garden</button>
+<main id="page" hidden>
+  <h1 id="heading">Little Things, Big Dreams ✨</h1><p id="message"></p>
+  <button id="add">+ Add a wish</button><p id="note" role="status"></p><section id="list"></section>
+</main>
+<dialog id="modal"><form method="dialog" id="form">
+  <input name="title" placeholder="Your wish" maxlength="120" required>
+  <textarea name="description" placeholder="Tell the stars more" maxlength="1000" rows="4"></textarea>
+  <input name="category" placeholder="Category (travel, food…)" maxlength="30">
+  <select name="priority"><option value="low">Someday</option><option value="medium" selected>Soon</option><option value="high">Very soon</option></select>
+  <input name="date" type="date">
+  <div><button value="save">Save wish</button><button value="cancel" formnovalidate>Cancel</button></div>
+</form></dialog>
+<script src="app.js"></script>

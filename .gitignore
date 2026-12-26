@@ -1,0 +1,5 @@
+.streamlit/secrets.toml
+output/
+songs/
+web/node_modules/
+web/.vercel/

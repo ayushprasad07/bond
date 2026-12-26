@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>For you</title>
+<style>
+html,body{margin:0;height:100%;background:#000}
+video{width:100%;height:100%;object-fit:contain;cursor:pointer}
+button{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#000;color:#fff;border:1px solid #fff;padding:10px 20px;font:16px monospace}
+</style>
+<video id="v" autoplay muted loop playsinline></video>
+<button id="b">Tap for sound</button>
+<script>
+v.src = "video.mp4?t=" + Date.now();  // always fetch the newest video
+const play = () => { v.muted = false; v.play(); b.remove(); };
+b.onclick = v.onclick = play;
+</script>
